@@ -81,6 +81,14 @@ model authenticates with, and a connection to your AAP MCP server.
   *LLM credential not configured*, so click *Set up connection*.
 +
 image::module-05/04-triage-model.png[title="", link=self, window=blank, width=100%]
++
+[TIP]
+====
+If the triage agent keeps picking the wrong route or stalls, switch
+its model to *Student LLM / claude-sonnet-4-6-a70b* in this same
+dropdown — same credential, no rewiring. Module 02 has the full
+walkthrough.
+====
 
 . Open *Select a credential* and choose *Student LLM Credential*.
 +

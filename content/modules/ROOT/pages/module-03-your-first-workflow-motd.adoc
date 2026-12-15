@@ -107,6 +107,15 @@ image::module-03/04-add-task-agent.png[title="", link=self, window=blank, width=
   *Student LLM / qwen3-235b*.
 +
 image::module-03/05-select-model.png[title="", link=self, window=blank, width=100%]
++
+[TIP]
+====
+`claude-sonnet-4-6-a70b` is listed under the same heading. If
+`qwen3-235b` gives weak or failing answers in a task agent step later
+in the lab, come back to this dropdown and switch — see
+xref:module-02-integrations-and-credentials.adoc[the swap walkthrough
+at the end of module 02].
+====
 
 . A *Credential* section appears reading *LLM credential not
   configured*. Click *Set up connection*.
