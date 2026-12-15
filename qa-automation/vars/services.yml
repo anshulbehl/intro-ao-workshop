@@ -117,7 +117,7 @@ healthcheck_http_probes:
     nonempty_key: data
     # The Claude Sonnet fallback (module 02's model swap) must be
     # enabled on the student virtual key, not just the default model.
-    pattern: 'claude-sonnet-4-6-a70b'
+    pattern: 'claude-sonnet-4-6'
   - name: OpenFlake MCP protocol and bearer credential
     kind: mcp
     required: ["{{ openflake_mcp_url }}", "{{ openflake_mcp_token }}"]
