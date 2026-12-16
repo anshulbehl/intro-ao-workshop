@@ -85,7 +85,7 @@ image::module-05/04-triage-model.png[title="", link=self, window=blank, width=10
 [TIP]
 ====
 If the triage agent keeps picking the wrong route or stalls, switch
-its model to *Student LLM / claude-sonnet-4-6* in this same
+its model to *Student LLM / claude-haiku-4-5* in this same
 dropdown — same credential, no rewiring. Module 02 has the full
 walkthrough.
 ====

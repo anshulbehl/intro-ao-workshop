@@ -110,7 +110,7 @@ image::module-03/05-select-model.png[title="", link=self, window=blank, width=10
 +
 [TIP]
 ====
-`claude-sonnet-4-6` is listed under the same heading. If
+`claude-haiku-4-5` is listed under the same heading. If
 `qwen3-235b` gives weak or failing answers in a task agent step later
 in the lab, come back to this dropdown and switch — see
 xref:module-02-integrations-and-credentials.adoc[the swap walkthrough
