@@ -111,10 +111,9 @@ image::module-03/05-select-model.png[title="", link=self, window=blank, width=10
 [TIP]
 ====
 `claude-haiku-4-5` is listed under the same heading. Automation
-orchestrator is still adding support for open-weights models, so
-`qwen3-235b` can occasionally stall, error, or return output you
-cannot use in a task agent step. If that happens, switch the step to
-haiku and re-run — see
+orchestrator can support multiple models, so if you experience an
+issue with the default open-weight model, feel free to switch the
+step to haiku and re-run — see
 xref:module-02-integrations-and-credentials.adoc[the swap walkthrough
 at the end of module 02].
 ====
