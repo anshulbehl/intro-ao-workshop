@@ -84,9 +84,11 @@ image::module-05/04-triage-model.png[title="", link=self, window=blank, width=10
 +
 [TIP]
 ====
-If the triage agent keeps picking the wrong route or stalls, switch
-its model to *Student LLM / claude-haiku-4-5* in this same
-dropdown — same credential, no rewiring. Module 02 has the full
+If the triage agent stalls, errors, or keeps picking the wrong route,
+switch its model to *Student LLM / claude-haiku-4-5* in this same
+dropdown — same credential, no rewiring. Automation orchestrator is
+still adding support for open-weights models, so `qwen3-235b` can
+behave inconsistently on task agent steps. Module 02 has the full
 walkthrough.
 ====
 
